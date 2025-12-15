@@ -1,0 +1,76 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    width: 300px;
+    background-color: #f0d9ff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 10px auto;
+    display: block;
+}
+
+.card-title {
+    margin-bottom: 10px;
+    color: #5b1e84;
+    font-size: 1.3rem;
+}
+
+.tech-list {
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #6b2fa0;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    margin-right: 5px;
+}
+
+.btn:hover {
+    background-color: #52217a;
+}
+
+/* IDs obligatorios */
+#perfil { border: 2px solid #e6c9ff; }
+#litio { border: 2px solid #bda0ff; }
+#museo { border: 2px solid #d8b6ff; }
+#congreso { border: 2px solid #c3a4ff; }
+
+/* Etiquetas */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #5b1e84;
+}
+
+p {
+    text-align: justify;
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 40px;
+    padding: 15px;
+    text-align: center;
+    background-color: #e6c9ff;
+    border-radius: 10px;
+    color: #4b2a6a;
+    font-size: 0.9rem;
+}
